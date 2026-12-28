@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sor!yu Browser Bridge</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 14px;
+      width: 260px;
+      background: #0E1117;
+      color: #F1F5F9;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      font-size: 13px;
+    }
+    .card {
+      background: #161B26;
+      border: 1px solid #252D3D;
+      border-radius: 8px;
+      padding: 12px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 15px;
+      color: #F1F5F9;
+    }
+    p {
+      margin: 0 0 10px;
+      color: #8B95A8;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 600;
+      background: #1D2240;
+      color: #A5B4FC;
+    }
+    .ok { background: #112822; color: #34D399; }
+    .err { background: #2D161A; color: #F87171; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Sor!yu Browser Bridge</h1>
+    <p>Streams Spotify Web, YouTube Music, YouTube, and SoundCloud to your local Sor!yu desktop app.</p>
+    <div id="status" class="pill">Checking ws://127.0.0.1:8765...</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Sor!yu Browser Bridge",
+  "version": "1.0.0",
+  "description": "Streams Spotify Web, YouTube Music, YouTube, and SoundCloud playback & cover art to Sor!yu for live synced Discord lyrics.",
+  "permissions": [],
+  "host_permissions": [
+    "https://open.spotify.com/*",
+    "https://music.youtube.com/*",
+    "https://www.youtube.com/*",
+    "https://soundcloud.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sor!yu Browser Bridge"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://open.spotify.com/*",
+        "https://music.youtube.com/*",
+        "https://www.youtube.com/*",
+        "https://soundcloud.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
